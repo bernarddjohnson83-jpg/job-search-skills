@@ -1,0 +1,16 @@
+# Personal configuration (contains PII)
+config.yaml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+
+# Skill packages
+*.skill
+
+# Cached data
+*.csv
